@@ -1,0 +1,105 @@
+:root {
+    --primary: #3489b6;
+    --accent: #feaf0c;
+    --text: #333;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    color: var(--text);
+    padding-top: 70px;
+}
+
+/* 🔹 بانر رئيسي */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../images/hero.jpg') center/cover no-repeat;
+    height: 90vh;
+}
+
+/* 🔹 الأزرار */
+.btn-primary {
+    background-color: var(--primary);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent);
+    color: #000;
+}
+
+/* 🔹 النشرة البريدية */
+.newsletter {
+    background: var(--primary);
+}
+
+/* 🔹 الفوتر */
+.footer {
+    background: var(--primary);
+}
+
+/* 🔹 البطاقات */
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+.tour-header {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('../images/istanbul.jpg') center/cover no-repeat;
+  height: 60vh;
+}
+
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid #eee;
+  background-color: #fff;
+}
+
+.card-title {
+  font-weight: bold;
+}
+:root {
+    --primary: #3489b6;
+    --accent: #feaf0c;
+    --text: #333;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    color: var(--text);
+    padding-top: 70px;
+}
+
+/* 🔹 بانر رئيسي */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../images/hero.jpg') center/cover no-repeat;
+    height: 90vh;
+}
+
+/* 🔹 الأزرار */
+.btn-primary {
+    background-color: var(--primary);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent);
+    color: #000;
+}
+
+/* 🔹 النشرة البريدية */
+.newsletter {
+    background: var(--primary);
+}
+
+/* 🔹 الفوتر */
+.footer {
+    background: var(--primary);
+}
+
+/* 🔹 البطاقات */
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}

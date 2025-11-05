@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الرحلة | رحلاتي</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- 🔹 Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">رحلاتي</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li class="nav-item"><a href="tours.html" class="nav-link">الرحلات</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">عنّا</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🔹 بانر الرحلة -->
+    <header class="tour-header d-flex align-items-center justify-content-center text-white text-center">
+        <div>
+            <h1 class="fw-bold display-5 mb-2">رحلة إلى إسطنبول</h1>
+
+        </div>
+    </header>
+
+    <!-- 🔹 تفاصيل الرحلة -->
+    <section class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <h2 class="text-primary mb-4">وصف الرحلة</h2>
+                <p class="lead text-muted">
+                    استمتع برحلة رائعة إلى مدينة إسطنبول الساحرة، المدينة التي تجمع بين التاريخ والثقافة والجمال
+                    الطبيعي.
+                    خلال هذه الرحلة ستزور المعالم السياحية الشهيرة مثل آيا صوفيا، قصر توب كابي، والجامع الأزرق، بالإضافة
+                    إلى جولة بحرية في مضيق البوسفور.
+                </p>
+
+                <!-- 🔹 جدول الأيام -->
+                <h4 class="fw-bold mt-5 mb-3 text-primary">خطة الرحلة اليومية:</h4>
+                <ul class="list-group">
+                    <li class="list-group-item"><strong>اليوم الأول:</strong> الوصول إلى المطار، استقبال وترتيب السكن في
+                        الفندق.</li>
+                    <li class="list-group-item"><strong>اليوم الثاني:</strong> زيارة آيا صوفيا والجامع الأزرق وساحة
+                        السلطان أحمد.</li>
+                    <li class="list-group-item"><strong>اليوم الثالث:</strong> جولة بحرية في مضيق البوسفور والتسوق في
+                        البازار الكبير.</li>
+                    <li class="list-group-item"><strong>اليوم الرابع:</strong> زيارة قصر توب كابي وحديقة جولهانه.</li>
+                    <li class="list-group-item"><strong>اليوم الخامس:</strong> مغادرة الفندق والعودة إلى الوطن.</li>
+                </ul>
+
+                <!-- 🔹 معرض صور -->
+                <h4 class="fw-bold mt-5 mb-3 text-primary">صور من الرحلة</h4>
+                <div class="row g-3">
+                    <div class="col-md-4"><img src="pexels-smuldur-2048865.jpg" class="img-fluid rounded shadow-sm"
+                            alt="إسطنبول 1"></div>
+                    <div class="col-md-4"><img src="pexels-adilgkkya-2668314.jpg" class="img-fluid rounded shadow-sm"
+                            alt="إسطنبول 2"></div>
+                    <div class="col-md-4"><img src="pexels-selimdersiniz-2042109.jpg" class="img-fluid rounded shadow-sm"
+                            alt="إسطنبول 3"></div>
+                </div>
+            </div>
+
+            <!-- 🔹 نموذج الحجز -->
+            <div class="col-lg-4">
+                <div class="card shadow-sm border-0 sticky-top" style="top:100px;">
+                    <div class="card-body">
+                        <h4 class="card-title text-primary mb-3">احجز الآن</h4>
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">الاسم الكامل</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">البريد الإلكتروني</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">عدد الأشخاص</label>
+                                <input type="number" class="form-control" min="1" value="1" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">تاريخ الرحلة</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">إرسال الحجز</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔹 الفوتر -->
+    <footer class="footer text-white py-4">
+        <div class="container text-center">
+            <p class="mb-1">© 2025 جميع الحقوق محفوظة - <strong>رحلاتي</strong></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
